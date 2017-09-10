@@ -34,8 +34,6 @@ To install the deviot developer branch follow this instructions
 
 1. Go to `Preferences > Package Package Control > Add Repository` and paste https://rawgit.com/gepd/Deviot/master/repository.json
 
-2. Go to `Preferences > Package Control > Upgrade Package`. After some seconds the plugin will be updated.
+2. Select `Upgrade/Override All Packages` and Deviot will be updated.
 
-3. If there is a new change in the branch and you are not receiving the update, select `Upgrade/Override All Packages` From the Package Control quick panel.
-
-4. Restart Sublime Text each time a change is pushed
+3. Restart Sublime Text each time a change is pushed.
