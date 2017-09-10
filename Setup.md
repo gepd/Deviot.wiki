@@ -30,26 +30,12 @@ Deviot will show a window with the state of the installation.
 
 ## Developer
 
-To install the developer version go to `Preferences > Package Settings > Package Control > Settings - User`, which will open the settings file. Add the `repositories` entry so it looks like this:
+To install the deviot developer branch follow this instructions 
 
-```json
-{
-    "bootstrapped": true,
-    "in_process_packages":
-    [
-    ],
+1. Go to `Preferences > Package Package Control > Add Repository` and paste https://rawgit.com/gepd/Deviot/master/repository.json
 
-    "installed_packages":
-    [
-	"Package Control"
-    ],
+2. Go to `Preferences > Package Control > Upgrade Package`. After some seconds the plugin will be updated.
 
-    "repositories": ["https://github.com/gepd/Deviot/tree/develop"]
-}
-```
+3. If there is a new change in the branch and you are not receiving the update, select `Upgrade/Override All Packages` From the Package Control quick panel.
 
-1. To upgrade the files open the Package Control quick panel `Preferences > Package Control` and select `Upgrade Package`. After some seconds the plugin will be updated.
-
-2. If there is a new change in the branch and you are not receiving the update, select `Upgrade/Override All Packages` From the Package Control quick panel.
-
-3. Restart Sublime Text each time a change is pushed
+4. Restart Sublime Text each time a change is pushed
