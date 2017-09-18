@@ -12,6 +12,28 @@ For windows you can download the installer from [this](https://www.python.org/do
 
 In UNIX environments python is already installed (in OS X since version 10.8)
 
+**Python in a custom Path**
+
+If you installed Python in a custom path and Deviot is not recognizing it, follow this instructions:
+
+1. Create a new file called `python.txt` and save it in `Packages/User/Deviot`. (To know where is the Packages folder go to `Sublime Text menu > Preferences > Browse Packages...`)
+
+2. Paste inside of the file`python.txt` the path where you installed python and the `Script` or `bin` folder, each in one line. (depending of your O.S).
+
+Your file should looks like this:
+
+```
+E:\custompath\Python27
+E:\custompath\Python27\Scripts
+```
+Or
+
+```
+/usr/custompath/bin
+```
+
+After restart Sublime Text, Deviot should recognize your python installation.
+
 ## Package Control
 
 To install Deviot from package control, first you need to install package control. If you already have installed, go to step 3
@@ -22,7 +44,7 @@ To install Deviot from package control, first you need to install package contro
 
 Deviot will show a window with the state of the installation.
 
-## Manually
+ # Manually
 
 1. [Download](https://github.com/gepd/Deviot/archive/master.zip) Deviot from the master branch.
 2. In Sublime Text go to `Preferences > Browse Packages...` and unzip the downloaded file there.
