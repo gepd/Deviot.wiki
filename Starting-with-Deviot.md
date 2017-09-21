@@ -7,7 +7,7 @@ The main difference you can find in PIO is it has is own project file/folder str
 ```
 But in PlatformIO it's different:
 
-```
+```ini
 [projectname]
 ├── lib
 ├── platformio.ini
@@ -31,7 +31,7 @@ There are two ways to create a new file:
 
 1. Enter `myfile.ino`, you will end with a file like this:
 
-```
+```cpp
 //myfile.ino
 
 void setup() {
@@ -44,7 +44,7 @@ void loop() {
 ```
 2. Enter `myfile.cpp`, you will end with this file:
 
-```
+```cpp
 //myfile.cpp
 
 #include <avr/io.h>
@@ -56,3 +56,13 @@ int main(void){
 ```
 
 If you enter a name whitout extension, Deviot will use the Arduino template by default, but you can change this behavior from `Deviot Menu > Options > Use CPP on New File`, this way you will end with the c++ template.
+
+### Select Board/Environment
+
+PlatformIO support more than 400 boards, you can find the full list from `Deviot Menu > Select Board`. Each time you select a board you will be adding it to the environment list. In the environment list (`Deviot Menu > Select Environment`) you will find the list of environments pre-selected in the `Select Board` option and the environments already initialized in the `platformio.ini` project file.
+
+You can remove an environment from `Deviot Menu > Select Board`, you will se a list all board availables, you can show only boards added, writing: `*`. 
+
+*Selecting a board will remove the environment from `platformio.ini` and the compiled files.*
+
+PlatformIO is able to compile more than one environment at time, Deviot does not support this feature yet, but you can open an issue to request priority in the implementation of this.
