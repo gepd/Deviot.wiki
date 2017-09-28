@@ -271,6 +271,7 @@ Open your dependenci file (like a library) an start to edit it. When you compile
 
 To `unfreeze` it you just need to go to `Compile/Upload Options > Freeze Sketch`, to this step doesn't matter what file your have selected.
 
+> This option is only available when you have selected a valid file: `.ino`, `.pde`, `.cpp`, `.c`, `.S`
 
 ## platformio.ini Untouch
 
@@ -337,6 +338,8 @@ Starts or stops the serial monitor asociated to the current serial port selected
 
 Sends a string/commands through the current selected serial port.
 
+> This option is only available when the Monitor Serial is running. 
+
 ## Send Persistent
 
 Allows you to send multiples strings/commands through serial port without pressing a shortcut or using the `Send` option in the Deviot menu.
@@ -347,15 +350,17 @@ Allows you to send multiples strings/commands through serial port without pressi
 
 Cleans the window of the active serial monitor.
 
+> This option is only available when the Monitor Serial is running. 
+
 ## Output in Deviot Console
 
 Shows the output of the serial monitor in the Deviot console
 
 ##  Auto-Scroll
 
-`Active` by default
-
 Makes the serial monitor window scroll automatically when new data is received.
+
+`Active` by default
 
 ## Auto-Clean View
 
