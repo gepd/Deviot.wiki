@@ -348,7 +348,7 @@ Allows you to send multiples strings/commands through serial port without pressi
 
 ## Clean Monitor View
 
-Cleans the window of the active serial monitor.
+Cleans the window of the active monitor serial.
 
 > This option is only available when the Monitor Serial is running. 
 
