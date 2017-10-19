@@ -58,6 +58,8 @@ To install the deviot developer branch follow this instructions
 
 2. Select `Preferences > Package Package Control > Upgrade Package` and Deviot will be updated.
 
+> If Deviot is not upgrading after the previous command try using `Package Control: Upgrade/Override All Packages`
+
 3. Restart Sublime Text each time a change is pushed.
 
 **Back to the master branch**
