@@ -49,7 +49,7 @@
 
 </br>
 
-* [Serial Port(s)](#serial-ports)
+* [Devices](#devices)
 * [Change OTA Password](#)
 
 </br>
@@ -316,9 +316,9 @@ Upload your firmware using a programmer (only for `atmelavr`)
 
 Deviot automates the process explained [here](http://docs.platformio.org/en/latest/platforms/atmelavr.html?highlight=programmer#upload-using-programmer)
 
-## Serial Port(s)
+## Devices
 
-Lists the serial port(s) to be use when you upload your firmware, it will also discover your MDNS devices, it's useful when you want to use the OTA feature with ESP devices.
+Lists the Devices to be use when you upload your firmware, it will also discover your MDNS devices, it's useful when you want to use the OTA feature with ESP devices. Use `Add IP Manually` if your device isn't listed (discovered by MDNS) and you know the IP or address of your device. The `Not Used` option avoids to select a serial port to upload your firmware, one useful example are the Teensy boards
 
 *You can also access to this option from the context menu (right click in your code panel)*
 
